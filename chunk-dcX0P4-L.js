@@ -1,1 +1,0 @@
-import{Q as c}from"./main-OUHBE527.js";function i(t,r){return!t||!t.startsWith(`/`)||t.startsWith(`//`)||t.startsWith(`/\\`)?r:t}function o(t){let r=i(t,`/account`);return c(r)?`/account`:r}export{o as n,i as t};
