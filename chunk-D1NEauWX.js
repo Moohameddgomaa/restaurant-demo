@@ -1,0 +1,1 @@
+var e=a=>!a?.hasUnsavedChanges()||window.confirm(`You have unsaved changes. Leave this page and discard them?`);export{e as t};

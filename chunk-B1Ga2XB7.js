@@ -1,0 +1,1 @@
+import{g as w}from"./chunk-CXfJbciG.js";var a={production:!0,apiBaseUrl:`/api`}.apiBaseUrl;function c(t){return`${a}${t.startsWith(`/`)?t:`/${t}`}`}function m(t){let n=new w;for(let[e,r]of Object.entries(t))if(!(r==null||r===``))if(Array.isArray(r))for(let s of r)n=n.append(e,String(s));else n=n.set(e,String(r));return n}export{c as n,m as r,a as t};
